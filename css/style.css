@@ -1,0 +1,58 @@
+/* element selectors */
+      p {
+        color: rgb(0, 42, 255);
+      }
+      h1 {
+        color: rgb(0, 255, 38);
+      }
+
+      /* id selector */
+      #heading {
+        color: rgb(106, 0, 255);
+        text align: center;
+        word-spacing: 0.5rem;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+
+        padding: 10px, 20px, 10px, 20px;
+
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+        margin-left: 1rem;
+        margin-right: 1rem;
+
+        margin: 10px, 20px, 10px, 20px;
+        margin: 50px;
+      }
+
+      /* class selector */
+      .para {
+        color: rgb(255, 102, 0);
+        font-size: 1.25rem;
+        font-weight: 600;
+        font-family: Arial, Helvetica, sans-serif;
+        font-style: italic;
+        text align: justify;
+        boarder-radius: 18px;
+      }
+ /* group selector */
+
+#heading, .para{
+  text-decoration: underline;
+}
+
+body{
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+.btn{
+   border: none;
+   background-color: teal;
+   color: white;
+   padding: 10px 20px;
+   border-radius: 10px
+
+}
